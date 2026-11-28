@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Russian voice input",
+    "description": "Adds a local Russian speech recognizer (GigaAM or Whisper) to the existing microphone button and selects it by default.",
+    "detail": "docs/DETAIL.md"
+  }
+}

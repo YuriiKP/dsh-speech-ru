@@ -1,0 +1,43 @@
+{
+  "name": "dsh-speech-ru",
+  "version": "2.0.0",
+  "description": "Local Russian speech recognition for DeepSeek Harness voice input, backed by GigaAM or Whisper models through sherpa-onnx.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "speech-to-text",
+    "russian",
+    "gigaam",
+    "whisper",
+    "sherpa-onnx",
+    "offline"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dependencies": {
+    "sherpa-onnx-node": "1.13.8"
+  },
+  "files": [
+    "index.js",
+    "worker-client.js",
+    "worker.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "README.ru.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

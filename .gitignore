@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# models are downloaded separately, never committed
+*.onnx
+*.tar.bz2
+*.part
+models/
+
+# audio fixtures
+test/*.wav
+
+# os / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

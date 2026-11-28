@@ -1,0 +1,19 @@
+# Russian voice input for DeepSeek Harness.
+#
+# Registers a local recognizer with the existing speech-to-text service and
+# selects it as the default. Model files are not part of this package: download
+# them as described in README.md, then restart the app.
+- insert:
+    - id: speech-ru
+      name: dsh-speech-ru
+      config:
+        providers:
+          - id: gigaam-ru
+            name: GigaAM v3 (RU)
+            modelDirectory: !!js dshHomePath('speech-to-text', 'gigaam-v3')
+        threads: 4
+        idleTimeoutMs: 600000
+- id: speech-to-text
+  config:
+    defaultProvider: gigaam-ru
+    language: ru
